@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ebris Staff | Ebris Foundation Technology</title>
+  <meta name="description" content="Ebris Operations: accesso rapido a strumenti, repository e progetti per il personale EBRIS.">
+  <meta name="theme-color" content="#05566f">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="staff.css">
+  <script>
+    /* Se la sessione è già autenticata, nasconde il gate prima del primo paint. */
+    try {
+      if (sessionStorage.getItem('ebris-staff-auth') === 'ok') {
+        document.documentElement.classList.add('is-unlocked');
+      }
+    } catch (err) {}
+  </script>
+</head>
+<body class="ops-page">
+  <div class="page" id="page" inert>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="EBRIS – European Biomedical Research Institute of Salerno, home">
+        <img src="assets/logo-ebris.png" width="360" height="160" alt="EBRIS – European Biomedical Research Institute of Salerno">
+      </a>
+
+      <nav class="main-nav" aria-label="Navigazione principale">
+        <a href="index.html">Home</a>
+        <a href="staff.html" aria-current="page">Ebris Staff</a>
+      </nav>
+    </header>
+
+    <main class="ops">
+      <header class="ops__intro">
+        <h1 class="ops__title">Ebris Operations</h1>
+        <span class="ops__rule" aria-hidden="true"></span>
+        <p class="ops__subtitle">Accesso rapido a strumenti, repository e progetti</p>
+      </header>
+
+      <div class="ops__grid">
+        <!-- 1. Dati e inventario -->
+        <section class="panel" aria-labelledby="panel-data">
+          <header class="panel__head">
+            <svg class="panel__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <ellipse cx="12" cy="5.2" rx="7.4" ry="2.8"/>
+              <path d="M4.6 5.2v6.1c0 1.55 3.31 2.8 7.4 2.8s7.4-1.25 7.4-2.8V5.2"/>
+              <path d="M4.6 11.3v6.1c0 1.55 3.31 2.8 7.4 2.8s7.4-1.25 7.4-2.8v-6.1"/>
+            </svg>
+            <span class="panel__sep" aria-hidden="true"></span>
+            <h2 class="panel__title" id="panel-data">Dati e inventario</h2>
+          </header>
+
+          <div class="panel__body">
+            <ul class="tool-list">
+              <li>
+                <a class="tool" href="cdgemm.html" data-link="cd-gemm">
+                  <svg class="tool__icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 2.8 20 7.4v9.2L12 21.2 4 16.6V7.4L12 2.8Z"/>
+                    <path d="M4 7.4 12 12l8-4.6"/>
+                    <path d="M12 12v9.2"/>
+                  </svg>
+                  <span class="tool__label">CD Gemm</span>
+                  <svg class="tool__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
+                </a>
+              </li>
+              <li>
+                <a class="tool" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQejwCWNF4WQM3H-ZaCkVxjuWW7s5ZOEN5HpHJpbdUhQ016tyQphxSzPOcWUQy4yx74D0ny4KvrD6jx/pubhtml?gid=1087197185&amp;single=true" target="_blank" rel="noopener noreferrer" data-link="cdgemm-physical-inventory">
+                  <svg class="tool__icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 2.8 20 7.4v9.2L12 21.2 4 16.6V7.4L12 2.8Z"/>
+                    <path d="M4 7.4 12 12l8-4.6"/>
+                    <path d="M12 12v9.2"/>
+                  </svg>
+                  <span class="tool__label">Cdgemm Physical Inventory</span>
+                  <svg class="tool__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
+                </a>
+              </li>
+              <li>
+                <a class="tool" href="gemma.html" data-link="gemma">
+                  <svg class="tool__icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 2.8c0 4.1 10 5.1 10 9.2s-10 5.1-10 9.2"/>
+                    <path d="M17 2.8c0 4.1-10 5.1-10 9.2s10 5.1 10 9.2"/>
+                    <path d="M8.4 6.6h7.2M8.4 17.4h7.2M9.8 10h4.4M9.8 14h4.4"/>
+                  </svg>
+                  <span class="tool__label">Gemma</span>
+                  <svg class="tool__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
+                </a>
+              </li>
+              <li>
+                <a class="tool" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQejwCWNF4WQM3H-ZaCkVxjuWW7s5ZOEN5HpHJpbdUhQ016tyQphxSzPOcWUQy4yx74D0ny4KvrD6jx/pubhtml?gid=446722879&amp;single=true" target="_blank" rel="noopener noreferrer" data-link="summary-cdgemm-read-only">
+                  <svg class="tool__icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M6.2 2.8h7.6l4 4v14.4H6.2z"/>
+                    <path d="M13.8 2.8v4h4"/>
+                    <path d="M9 12.2h6M9 15.8h6M9 8.8h2.4"/>
+                  </svg>
+                  <span class="tool__label">Summary CDGEMM Read-Only</span>
+                  <svg class="tool__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
+                </a>
+              </li>
+              <li>
+                <a class="tool" href="https://app.powerbi.com/view?r=eyJrIjoiYjQ5OGVjYjMtZGE4ZS00NDlmLWE3ZTctYTJhYmE2Y2E5ZTAzIiwidCI6IjUzMDk1OWVhLTZiNmYtNGJhYy1iZTA3LTExYjhmNWMwYWRmYSIsImMiOjl9" target="_blank" rel="noopener noreferrer" data-link="data-mining-ihmcsa">
+                  <svg class="tool__icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 20v-4.4" stroke-width="2.5"/>
+                    <path d="M9.7 20V11" stroke-width="2.5"/>
+                    <path d="M14.3 20v-6.6" stroke-width="2.5"/>
+                    <path d="M19 20V4.4" stroke-width="2.5"/>
+                  </svg>
+                  <span class="tool__label">Data Mining IHMCSA</span>
+                  <svg class="tool__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
+                </a>
+              </li>
+              <li>
+                <a class="tool" href="https://app.powerbi.com/view?r=eyJrIjoiYjBiYzI3MjMtMjNmZC00ZjVhLTk3NTAtMDc1ZmI5ZTI2ODlkIiwidCI6IjUzMDk1OWVhLTZiNmYtNGJhYy1iZTA3LTExYjhmNWMwYWRmYSIsImMiOjl9" target="_blank" rel="noopener noreferrer" data-link="ebris-last-metagenomics">
+                  <svg class="tool__icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 2.8c0 4.1 10 5.1 10 9.2s-10 5.1-10 9.2"/>
+                    <path d="M17 2.8c0 4.1-10 5.1-10 9.2s10 5.1 10 9.2"/>
+                    <path d="M8.4 6.6h7.2M8.4 17.4h7.2M9.8 10h4.4M9.8 14h4.4"/>
+                  </svg>
+                  <span class="tool__label">Ebris Last Metagenomics</span>
+                  <svg class="tool__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- 2. Intelligenza artificiale -->
+        <section class="panel panel--ai" aria-labelledby="panel-ai">
+          <header class="panel__head">
+            <svg class="panel__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="6.5" y="6.5" width="11" height="11" rx="2"/>
+              <path d="M9.5 2.8v3.7M14.5 2.8v3.7M9.5 17.5v3.7M14.5 17.5v3.7M2.8 9.5h3.7M2.8 14.5h3.7M17.5 9.5h3.7M17.5 14.5h3.7"/>
+              <text x="12" y="14.95" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="5.2" fill="currentColor" stroke="none">AI</text>
+            </svg>
+            <span class="panel__sep" aria-hidden="true"></span>
+            <h2 class="panel__title" id="panel-ai">Intelligenza artificiale</h2>
+          </header>
+
+          <div class="panel__body">
+            <p class="ai-res__sub">Risorse AI EBRIS</p>
+
+            <ul class="ai-res__list">
+              <li>
+                <a class="ai-res__card" href="https://docs.google.com/presentation/d/1Vw2w1ejV1XBpOfvvGD2Feg2QpKvvnOTNfTqcX-5bv0E/edit?usp=sharing" target="_blank" rel="noopener noreferrer" data-link="presentazione-ai">
+                  <svg class="ai-res__icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3.2" y="4" width="17.6" height="11.4" rx="1.8"/>
+                    <path d="M12 15.4v2.4M8.4 21l3.6-3.2L15.6 21"/>
+                    <path d="M7.4 11.6 10 9l2.2 2.2 3.4-3.4"/>
+                    <path d="M13.6 7.8h2.2v2.2"/>
+                  </svg>
+                  <span class="ai-res__sep" aria-hidden="true"></span>
+                  <span class="ai-res__text">
+                    <span class="ai-res__title">Presentazione AI</span>
+                    <span class="ai-res__desc">Presentazione e panoramica</span>
+                  </span>
+                  <svg class="ai-res__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
+                </a>
+              </li>
+              <li>
+                <a class="ai-res__card" href="aitech.html?from=staff" data-link="ai-tech">
+                  <svg class="ai-res__icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 3.4 21 8l-9 4.6L3 8l9-4.6Z"/>
+                    <path d="m3 12.2 9 4.6 9-4.6"/>
+                    <path d="m3 16.2 9 4.6 9-4.6"/>
+                  </svg>
+                  <span class="ai-res__sep" aria-hidden="true"></span>
+                  <span class="ai-res__text">
+                    <span class="ai-res__title">AI Tech</span>
+                    <span class="ai-res__desc">Repository e modulo di richiesta</span>
+                  </span>
+                  <svg class="ai-res__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- 3. Repository e report — nascosto su richiesta, pronto da riattivare
+             togliendo l'attributo "hidden" da questa sezione. -->
+        <section class="panel" hidden aria-labelledby="panel-repo">
+          <header class="panel__head">
+            <svg class="panel__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 7.2A2.2 2.2 0 0 1 5.2 5h3.5l2 2.2h8.1A2.2 2.2 0 0 1 21 9.4v7.4a2.2 2.2 0 0 1-2.2 2.2H5.2A2.2 2.2 0 0 1 3 16.8z"/>
+            </svg>
+            <span class="panel__sep" aria-hidden="true"></span>
+            <h2 class="panel__title" id="panel-repo">Repository e report</h2>
+          </header>
+
+          <div class="panel__body">
+            <ul class="tool-list">
+              <li>
+                <a class="tool" href="#" data-link="repository-call-oncoterapie">
+                  <svg class="tool__icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 7.2A2.2 2.2 0 0 1 5.2 5h3.5l2 2.2h8.1A2.2 2.2 0 0 1 21 9.4v7.4a2.2 2.2 0 0 1-2.2 2.2H5.2A2.2 2.2 0 0 1 3 16.8z"/>
+                  </svg>
+                  <span class="tool__label">Repository&amp;Call Oncoterapie</span>
+                  <svg class="tool__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
+                </a>
+              </li>
+              <li>
+                <a class="tool" href="#" data-link="repository-opade">
+                  <svg class="tool__icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 7.2A2.2 2.2 0 0 1 5.2 5h3.5l2 2.2h8.1A2.2 2.2 0 0 1 21 9.4v7.4a2.2 2.2 0 0 1-2.2 2.2H5.2A2.2 2.2 0 0 1 3 16.8z"/>
+                  </svg>
+                  <span class="tool__label">Repository Opade</span>
+                  <svg class="tool__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
+                </a>
+              </li>
+              <li>
+                <a class="tool" href="https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/myarea/projects" target="_blank" rel="noopener noreferrer" data-link="eur-continuous-reporting">
+                  <svg class="tool__icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 20v-4.4" stroke-width="2.5"/>
+                    <path d="M9.7 20V11" stroke-width="2.5"/>
+                    <path d="M14.3 20v-6.6" stroke-width="2.5"/>
+                    <path d="M19 20V4.4" stroke-width="2.5"/>
+                  </svg>
+                  <span class="tool__label">Eur Continuous Reporting</span>
+                  <svg class="tool__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
+                </a>
+              </li>
+              <li>
+                <a class="tool" href="#" data-link="r-and-d">
+                  <svg class="tool__icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M9.2 3h5.6"/>
+                    <path d="M10 3v5.6L4.6 18a2.2 2.2 0 0 0 2 3.2h10.8a2.2 2.2 0 0 0 2-3.2L14 8.6V3"/>
+                    <path d="M7.2 15h9.6"/>
+                  </svg>
+                  <span class="tool__label">R&amp;D(Research&amp;Development)</span>
+                  <svg class="tool__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5.5 6.5 6.5L9 18.5"/></svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; Ebris Foundation</p>
+    </footer>
+  </div>
+
+  <!-- Gate password: protezione lato client, la pagina resta statica. -->
+  <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" aria-describedby="gate-text">
+    <div class="gate__box" id="gate-box">
+      <span class="gate__badge" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <rect x="4.6" y="10.7" width="14.8" height="10.1" rx="2.4"/>
+          <path d="M7.8 10.7V7.9a4.2 4.2 0 0 1 8.4 0v2.8"/>
+          <path d="M12 15v2.1"/>
+        </svg>
+      </span>
+      <h2 class="gate__title" id="gate-title">Accesso riservato</h2>
+      <p class="gate__text" id="gate-text">Questa area è riservata al personale EBRIS. Inserisci la password per consultare Ebris Operations.</p>
+
+      <form class="gate__form" id="gate-form" novalidate>
+        <label class="gate__label" for="gate-password">Password</label>
+        <input class="gate__input" id="gate-password" name="password" type="password" autocomplete="current-password" spellcheck="false" required>
+        <p class="gate__error" id="gate-error" role="alert">Password non corretta. Riprova.</p>
+        <button class="gate__submit" type="submit">Entra</button>
+      </form>
+
+      <p class="gate__note">L'accesso resta attivo fino alla chiusura del browser.</p>
+    </div>
+  </div>
+
+  <script src="staff.js" defer></script>
+</body>
+</html>

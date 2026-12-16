@@ -1,0 +1,510 @@
+/* --------------------------------------------------------------------------
+   Ebris Foundation Technology – AI Tech (Richiesta dati – Core bAI)
+   Font self-hosted, nessuna dipendenza esterna.
+   -------------------------------------------------------------------------- */
+
+@font-face {
+  font-family: "Poppins";
+  src: url("assets/fonts/poppins-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("assets/fonts/poppins-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("assets/fonts/poppins-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("assets/fonts/lato-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --white: #ffffff;
+  --teal: #05566f;
+  --teal-deep: #044b5e;
+  --ink: #0b4658;
+  --text: #262626;
+  --gold: #c3922a;
+  --gold-border: #d3b177;
+  --gold-text: #b28a45;
+  --bg: #f5f7f5;
+  --line: #e8ebe9;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.at-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+/* ------------------------------- Header ---------------------------------- */
+
+.at-header {
+  display: flex;
+  flex: none;
+  align-items: center;
+  height: clamp(68px, 6.67vw, 86px);
+  padding: 0 clamp(12px, 1.4vw, 18px) 10px clamp(16px, 2.02vw, 26px);
+  border-bottom: 1px solid var(--line);
+  background: var(--white);
+}
+
+.at-brand {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: clamp(10px, 1.4vw, 18px);
+  color: #0f5c6d;
+  line-height: 0;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.at-brand__mark {
+  width: auto;
+  height: clamp(42px, 4.81vw, 62px);
+}
+
+.at-brand__rule {
+  flex: none;
+  width: 1px;
+  height: clamp(20px, 2.02vw, 26px);
+  background: #d9dedb;
+}
+
+.at-brand__tagline {
+  margin-left: clamp(4px, 0.62vw, 8px);
+  color: #0f5c6d;
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+  font-size: clamp(9px, 1.008vw, 13px);
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: 0.002em;
+  white-space: nowrap;
+}
+
+.at-back {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(6px, 0.7vw, 9px);
+  height: clamp(38px, 3.49vw, 45px);
+  margin-left: auto;
+  padding: 0 clamp(16px, 1.86vw, 24px);
+  border: 1.5px solid #0f5c6d;
+  border-radius: 999px;
+  color: var(--teal);
+  font-family: "Lato", "Segoe UI", Arial, sans-serif;
+  font-size: clamp(14px, 1.55vw, 20px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.006em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.at-back__arrow {
+  flex: none;
+  width: 0.58em;
+  height: 0.58em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.at-back:hover {
+  background: rgba(5, 86, 111, 0.07);
+}
+
+/* -------------------------------- Stage ---------------------------------- */
+
+.at-main {
+  flex: 1 1 auto;
+  padding: clamp(26px, 6.74vw, 87px) 0 clamp(26px, 4.96vw, 64px);
+  background: var(--bg);
+}
+
+.at-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 735px) minmax(0, 1fr);
+  align-items: start;
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding-left: clamp(16px, 1.71vw, 22px);
+}
+
+/* -------------------------------- Card ----------------------------------- */
+
+.at-card {
+  min-width: 0;
+  padding: clamp(26px, 3.18vw, 41px) clamp(20px, 2.48vw, 32px) clamp(22px, 2.64vw, 34px);
+  border-radius: 22px;
+  background: var(--white);
+  box-shadow: 0 20px 42px -28px rgba(11, 60, 72, 0.45), 0 3px 8px rgba(11, 60, 72, 0.05);
+}
+
+.at-title {
+  margin: 0;
+  color: var(--teal);
+  font-size: clamp(30px, 3.876vw, 50px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+.at-rule {
+  display: block;
+  width: clamp(70px, 8.06vw, 104px);
+  height: clamp(5px, 0.62vw, 8px);
+  margin-top: clamp(20px, 2.71vw, 35px);
+  border-radius: 999px;
+  background: var(--teal);
+}
+
+.at-lead {
+  max-width: 671px;
+  margin: clamp(16px, 1.94vw, 25px) 0 0;
+  color: var(--text);
+  font-size: clamp(16px, 1.59vw, 20.5px);
+  font-weight: 400;
+  line-height: 1.635;
+  letter-spacing: 0;
+}
+
+.at-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: clamp(9px, 1.05vw, 13.5px);
+  height: clamp(44px, 4.42vw, 57px);
+  margin: clamp(22px, 2.64vw, 34px) 0 0;
+  padding: 0 clamp(18px, 2.17vw, 28px);
+  border: 1.5px solid var(--gold-border);
+  border-radius: 999px;
+  color: var(--gold-text);
+  font-size: clamp(16px, 1.67vw, 21.5px);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.005em;
+  white-space: nowrap;
+}
+
+.at-pill__icon {
+  flex: none;
+  width: clamp(22px, 2.17vw, 28px);
+  height: clamp(22px, 2.17vw, 28px);
+  fill: none;
+  stroke: #c9a24e;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.at-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(16px, 2.64vw, 34px);
+  width: 100%;
+  height: clamp(58px, 6.05vw, 78px);
+  margin-top: clamp(22px, 2.71vw, 35px);
+  padding: 0 clamp(16px, 2vw, 26px) 0 clamp(16px, 3.72vw, 48px);
+  border-radius: clamp(20px, 2.48vw, 32px);
+  background: var(--teal);
+  box-shadow: 0 14px 24px -16px rgba(4, 62, 78, 0.6);
+  color: var(--white);
+  font-size: clamp(19px, 2.364vw, 30.5px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.at-cta__label {
+  min-width: 0;
+}
+
+.at-cta__chev {
+  flex: none;
+  width: clamp(18px, 1.86vw, 24px);
+  height: clamp(18px, 1.86vw, 24px);
+  fill: none;
+  stroke: #c9a24e;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 180ms ease;
+}
+
+.at-cta:hover {
+  background: var(--teal-deep);
+  box-shadow: 0 18px 28px -16px rgba(4, 62, 78, 0.66);
+  transform: translateY(-1px);
+}
+
+.at-cta:hover .at-cta__chev {
+  transform: translateX(3px);
+}
+
+.at-cta:active {
+  transform: translateY(0);
+}
+
+/* ----------------------------- Illustrazione ------------------------------ */
+
+.at-art {
+  width: min(100%, 510px);
+  height: auto;
+  margin: -11px 0 0 auto;
+}
+
+/* ---------------------------- Focus & motion ----------------------------- */
+
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.at-back:focus-visible {
+  outline-color: var(--teal);
+}
+
+.at-cta:focus-visible {
+  outline-color: var(--gold);
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .at-card,
+  .at-art {
+    animation: rise-in 560ms cubic-bezier(0.22, 0.8, 0.26, 1) both;
+  }
+
+  .at-card {
+    animation-delay: 40ms;
+  }
+
+  .at-art {
+    animation-delay: 130ms;
+  }
+}
+
+/* ------------------------------- Tablet ---------------------------------- */
+
+@media (max-width: 1180px) {
+  .at-stage {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.62fr);
+    gap: clamp(18px, 2.4vw, 34px);
+    padding-right: clamp(16px, 1.71vw, 22px);
+  }
+
+  .at-art {
+    margin-top: -6px;
+    width: 100%;
+  }
+}
+
+/* --------------------------- Tablet stretto ------------------------------ */
+
+@media (max-width: 860px) {
+  .at-stage {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: clamp(20px, 3vw, 28px);
+  }
+
+  .at-brand__rule,
+  .at-brand__tagline {
+    display: none;
+  }
+
+  .at-card {
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+  }
+
+  .at-art {
+    width: min(420px, 88%);
+    margin: 0 auto;
+    justify-self: center;
+  }
+}
+
+/* ------------------------------- Mobile ---------------------------------- */
+
+@media (max-width: 620px) {
+  .at-header {
+    height: 66px;
+    padding: 0 12px 0 14px;
+  }
+
+  .at-brand__mark {
+    height: 42px;
+  }
+
+  .at-back {
+    gap: 6px;
+    height: 38px;
+    padding: 0 13px;
+    font-size: 15px;
+  }
+
+  .at-main {
+    padding: 22px 0 26px;
+  }
+
+  .at-card {
+    padding: 24px 18px 22px;
+    border-radius: 18px;
+  }
+
+  .at-title {
+    font-size: clamp(28px, 7.4vw, 36px);
+  }
+
+  .at-rule {
+    width: 78px;
+    height: 5px;
+    margin-top: 18px;
+  }
+
+  .at-lead {
+    margin-top: 14px;
+    font-size: 16px;
+    line-height: 1.58;
+  }
+
+  .at-pill {
+    height: 44px;
+    margin-top: 20px;
+    padding: 0 16px;
+    gap: 9px;
+    font-size: 16px;
+  }
+
+  .at-pill__icon {
+    width: 22px;
+    height: 22px;
+  }
+
+  .at-cta {
+    height: 58px;
+    margin-top: 22px;
+    gap: 14px;
+    border-radius: 18px;
+    font-size: 19px;
+  }
+
+  .at-cta__chev {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+@media (max-width: 420px) {
+  .at-brand__mark {
+    height: 38px;
+  }
+
+  .at-back {
+    font-size: 14px;
+    padding: 0 11px;
+  }
+
+  .at-pill {
+    font-size: 14.5px;
+    padding: 0 13px;
+    gap: 8px;
+  }
+
+  .at-pill__icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .at-cta {
+    height: auto;
+    min-height: 58px;
+    padding: 12px 14px;
+    gap: 10px;
+    border-radius: 16px;
+    font-size: 17px;
+    line-height: 1.2;
+  }
+
+  .at-cta__chev {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
