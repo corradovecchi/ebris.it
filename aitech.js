@@ -1,5 +1,5 @@
 /* --------------------------------------------------------------------------
-   Ebris Foundation Technology – AI Tech
+   Ebris Foundation Technology – AI Request
    Imposta il pulsante di ritorno: Home se si arriva dalla home, altrimenti
    Ebris Staff (parametro ?from=home|staff, con fallback sul referrer).
    -------------------------------------------------------------------------- */
